@@ -1,0 +1,102 @@
+import type { HiddenMemory, MemoryCategory, MemoryItem } from '~/types/content'
+
+export const memoryCategories: { id: MemoryCategory; label: string }[] = [
+  { id: 'all', label: 'All Keepsakes' },
+  { id: 'smiles', label: 'The Smiles' },
+  { id: 'little-moments', label: 'The Little Moments' },
+  { id: 'memories', label: 'The Memories' },
+  { id: 'moments-i-miss', label: 'The Moments I Miss' },
+]
+
+export const memoryItems: MemoryItem[] = [
+  {
+    id: 'memory-01',
+    assetId: 'memory-photo-01',
+    category: 'smiles',
+    dateOrPeriod: '[MEMORY_01_DATE]',
+    caption: '[MEMORY_CAPTION_01]',
+    story: '[MEMORY_STORY_01 — Share why this smile or moment stays close to you.]',
+    displayVariant: 'gallery-print',
+    tiltDeg: -0.8,
+    handwrittenNote: 'kept close',
+  },
+  {
+    id: 'memory-02',
+    assetId: 'memory-photo-02',
+    category: 'little-moments',
+    dateOrPeriod: '[MEMORY_02_DATE]',
+    caption: '[MEMORY_CAPTION_02]',
+    story: '[MEMORY_STORY_02 — Describe the ordinary detail that made this day unforgettable.]',
+    displayVariant: 'polaroid',
+    tiltDeg: 1.4,
+  },
+  {
+    id: 'memory-03',
+    assetId: 'memory-photo-03',
+    category: 'memories',
+    dateOrPeriod: '[MEMORY_03_DATE]',
+    caption: '[MEMORY_CAPTION_03]',
+    story: '[MEMORY_STORY_03 — Write the memory behind this photograph.]',
+    displayVariant: 'date-slip',
+    tiltDeg: -1.2,
+  },
+  {
+    id: 'memory-04',
+    assetId: 'memory-photo-04',
+    category: 'moments-i-miss',
+    dateOrPeriod: '[MEMORY_04_DATE]',
+    caption: '[MEMORY_CAPTION_04]',
+    story: '[MEMORY_STORY_04 — Share what you miss most about this moment.]',
+    displayVariant: 'polaroid',
+    tiltDeg: 0.9,
+    handwrittenNote: 'miss this',
+  },
+  {
+    id: 'memory-05',
+    assetId: 'memory-photo-05',
+    category: 'smiles',
+    dateOrPeriod: '[MEMORY_05_DATE]',
+    caption: '[MEMORY_CAPTION_05]',
+    story: '[MEMORY_STORY_05 — Write the story behind this photograph.]',
+    displayVariant: 'film-duo',
+    tiltDeg: -0.6,
+  },
+  {
+    id: 'memory-06',
+    assetId: 'memory-photo-06',
+    category: 'little-moments',
+    dateOrPeriod: '[MEMORY_06_DATE]',
+    caption: '[MEMORY_CAPTION_06]',
+    story: '[MEMORY_STORY_06 — Write the story behind this photograph.]',
+    displayVariant: 'polaroid',
+    tiltDeg: 1.3,
+  },
+  {
+    id: 'memory-07',
+    assetId: 'memory-photo-07',
+    category: 'memories',
+    dateOrPeriod: '[MEMORY_07_DATE]',
+    caption: '[MEMORY_CAPTION_07]',
+    story: '[MEMORY_STORY_07 — Write the story behind this photograph.]',
+    displayVariant: 'gallery-print',
+    tiltDeg: -1.1,
+  },
+  {
+    id: 'memory-08',
+    assetId: 'memory-photo-08',
+    category: 'moments-i-miss',
+    dateOrPeriod: '[MEMORY_08_DATE]',
+    caption: '[MEMORY_CAPTION_08]',
+    story: '[MEMORY_STORY_08 — Write the story behind this photograph.]',
+    displayVariant: 'date-slip',
+    tiltDeg: 0.7,
+  },
+]
+
+export const hiddenMemory: HiddenMemory = {
+  triggerLabel: 'kept between the pages',
+  title: '[HIDDEN_MEMORY_TITLE — A private inside joke or quiet note]',
+  dateOrPeriod: '[OPTIONAL_DATE]',
+  message:
+    '[HIDDEN_MEMORY_MESSAGE — Add a private joke, small secret, or note meant only as a little bonus for finding this corner.]',
+}

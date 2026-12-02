@@ -1,0 +1,24 @@
+GEMINI AGENT INSTRUCTION — IMAGE ASSET MANIFEST
+
+Use `image-manifest.ts` and `IMAGE-ASSET-GUIDE.md` as the only source of truth for the website's image assets.
+
+Before implementing any scene:
+1. Read the full manifest and guide.
+2. Use the exact asset IDs, filenames, paths, aspect ratios, visual briefs, alt text rules, and fallback behavior defined there.
+3. Do not invent additional image assets or change the visual subject without updating the manifest first.
+4. Personal photos (`kind: 'personal'`, `status: 'owner-provided'`) must never be searched online, generated, or replaced by stock images. If not supplied, show the specified fallback or omit the slot.
+5. Decorative assets may be sourced or generated only according to their `visualBrief`, `searchQuery`, and `generationPrompt`.
+6. Do not infer real dates, places, events, memories, identity, or captions from photographs or EXIF metadata.
+7. Do not place text inside raster images. Use HTML text overlays.
+8. Use CSS/SVG for interactive orbs, lines, envelopes, constellation interactions, and candle animations wherever practical.
+9. Preserve the original aspect ratio of personal photographs. Tune `object-position` only after inspecting the actual image.
+10. Add no random stock-photo filler. Missing optional images must reflow gracefully.
+
+Implementation requirement:
+- Components must resolve images by manifest ID, not hardcoded guessed paths.
+- Add a development-time check that warns when a required owner-provided asset is missing.
+- Do not fail production rendering because an optional personal image is absent.
+- Keep decorative asset attribution (source URL, creator, license, retrieval date) in a separate `image-attributions.ts` file when web-sourced assets are selected.
+- Do not treat a search query as proof that an image was actually downloaded or licensed.
+
+The goal is deterministic visual output: the agent must not improvise image subjects, filenames, crops, or personal context.
